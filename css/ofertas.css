@@ -1,0 +1,225 @@
+body {
+    font-family: Arial, sans-serif;
+}
+.navbar {
+    background-color: rgba(255, 255, 255, 0.9) !important;
+    position: absolute;
+    width: 100%;
+    z-index: 1000;
+    padding: 0.5rem 1rem;
+}
+.navbar-brand img {
+    height: 35px;
+}
+.nav-link {
+    color: #06264c !important;
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 0.5rem 1rem !important;
+    transition: color 0.3s ease;
+}
+.nav-link1 {
+  color: #ffffffd5 !important;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.5rem 1rem !important;
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+    color: #0058a3 !important;
+}
+.hero {
+    background-image: url('../img/pexels-ahmet-cotur-776571149-19075396.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    position: relative;
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    color: white;
+}
+.hero h1 {
+    font-size: 4.5rem;
+    font-weight: 800;
+    line-height: 1;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+.btn-reserva {
+    background-color:  #ffdd00;
+    color: #06264c;
+    font-weight: bold;
+    padding: 0.75rem 2rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 3px;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+}
+.btn-reserva:hover {
+    color: #06264c;
+    background-color: #ffc107;
+}
+.btn-iniciar-sesion a{
+  text-decoration: none;
+}
+.btn-iniciar-sesion {
+    border: 2px solid #0070bd;
+    color: #0070bd;
+    background-color: #0070bd;
+    color: white;
+    font-weight: bold;
+    padding: 0.4rem 1rem;
+    font-size: 0.85rem;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.btn-iniciar-sesion:hover {
+    background-color: #0071bdd5;
+    color: white;
+}
+.country-select {
+    font-size: 0.8rem;
+    color: #000000 !important;
+    font-weight: bold;
+}
+.section-title {
+    color: #002244;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+.section-subtitle {
+    color: #333;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+.cruise-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.cruise-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+.cruise-card .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0));
+    color: white;
+    padding: 1.5rem 1rem;
+    text-align: left;
+}
+.cruise-card .cruise-text {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    opacity: 0.9;
+}
+.cruise-card .destination {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin: 0.2rem 0;
+    text-transform: uppercase;
+}
+.cruise-card .price {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.row.g-4 {
+    --bs-gutter-x: 1.5rem;
+}
+.short-cruise {
+            background-color: #f8f9fa;
+            padding: 2rem;
+        }
+        .short-cruise h2 {
+            color: #002244;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        .short-cruise p {
+            font-size: 1rem;
+            color: #333;
+        }
+        .btn-reserve {
+            background-color: #ffdd00;
+            color: #002244;
+            font-weight: bold;
+            padding: 0.5rem 2rem;
+        }
+        .section-title {
+    color: #002244;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+}
+
+.cruise-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+}
+
+.cruise-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.cruise-card .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0));
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.cruise-card .cruise-name {
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.cruise-card .price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.btn-reserve {
+    background-color: #ffd700;
+    color: #002244;
+    font-weight: bold;
+    padding: 5px 15px;
+    border: none;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.row.g-4 {
+    --bs-gutter-x: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .row.justify-content-center {
+        margin: 0 -15px;
+    }
+    .col-md-4 {
+        padding: 0 15px;
+    }
+}

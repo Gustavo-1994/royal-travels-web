@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+}
+.navbar {
+    background-color: #1313131a !important;
+    width: 100%;
+    z-index: 1000;
+    padding: 0.5rem 1rem;
+}
+.navbar-brand img {
+    height: 35px;
+}
+.nav-link {
+    color: #06264c !important;
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 0.5rem 1rem !important;
+    transition: color 0.3s ease;
+}
+.nav-link1 {
+  color: #ffffffd5 !important;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.5rem 1rem !important;
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+    color: #0058a3 !important;
+}
+.btn-iniciar-sesion a{
+    text-decoration: none;
+  }
+  .btn-iniciar-sesion {
+      border: 2px solid #0070bd;
+      color: #0070bd;
+      background-color: #0070bd;
+      color: white;
+      font-weight: bold;
+      padding: 0.4rem 1rem;
+      font-size: 0.85rem;
+      transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  .btn-iniciar-sesion:hover {
+      background-color: #0071bdd5;
+      color: white;
+  }
+.main-offer {
+    color: #0076ce;
+    font-size: 2rem;
+    font-weight: bold;
+}
+.filter-bar {
+    background-color: #f8f9fa;
+    padding: 10px 0;
+    margin-bottom: 20px;
+}
+.cruise-card {
+    margin-bottom: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.cruise-image {
+    height: 400px;
+    object-fit: cover;
+    width: 100%;
+}
+.nights-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.cruise-title {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+    font-size: 1.5rem;
+}
+.btn-royal {
+    background-color: #0076ce;
+    color: white;
+}
+.btn-royal:hover {
+    background-color: #005fa3;
+    color: white;
+}
+.price {
+    color: #0076ce;
+    font-size: 1.5rem;
+    font-weight: bold;
+}

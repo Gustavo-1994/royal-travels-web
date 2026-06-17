@@ -1,0 +1,56 @@
+body {
+    background-color: #0079c2;
+    background-image: url('cruise-structure.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.login-container {
+    background-color: white;
+    border-radius: 8px;
+    padding: 30px;
+    width: 400px;
+    margin: 0 auto;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.royal-logo {
+    color: #0076ce;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.form-control {
+    border-radius: 4px;
+    border: 1px solid #ced4da;
+}
+.btn-primary {
+    background-color: #0076ce;
+    border: none;
+    border-radius: 4px;
+}
+.btn-primary:hover {
+    background-color: #005fa3;
+}
+.footer-links {
+    text-align: center;
+    padding: 10px 0;
+    background-color: rgba(0,0,0,0.5);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+.footer-links a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 12px;
+}
+.form-check-input {
+    border-color: #0076ce;
+}
+.form-check-label, .login-links {
+    font-size: 14px;
+}
